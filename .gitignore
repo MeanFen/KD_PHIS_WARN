@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Model checkpoints & training outputs (>100MB)
+outputs/
+teacher/
+student_baseline/
+tmp/
+
+# Large datasets (>100MB - vượt giới hạn GitHub)
+meajor_cleaned_preprocessed.csv
